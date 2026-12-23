@@ -1,1 +1,2 @@
-# site-com
+# gribouillisdevie.com
+Renvoie vers https://gribouillisdevie.fr/en/
